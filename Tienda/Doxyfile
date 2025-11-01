@@ -1,0 +1,9 @@
+PROJECT_NAME           = "Tienda en línea"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = NO
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+
